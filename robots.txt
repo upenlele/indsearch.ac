@@ -1,0 +1,10 @@
+# Block Googlebot and Adsbot
+# User-agent: Googlebot
+User-agent: Googlebot-Image
+User-agent: bingbot
+User-agent: UptimeRobot
+User-agent: MJ12bot
+User-agent: AhrefsBot
+User-agenr: bot\*
+Disallow: /
+
